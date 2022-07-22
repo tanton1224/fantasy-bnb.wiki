@@ -1,4 +1,4 @@
-# Welcome to _**fantasiaBnB**_!
+# Welcome to _**FantasyBnB**_!
 
 
 ## Database Schema:
