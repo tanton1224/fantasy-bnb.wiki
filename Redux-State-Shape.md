@@ -1,3 +1,4 @@
+```
 store = {
     session: {
         user: {
@@ -43,3 +44,4 @@ store = {
         spotId: [ {url: "image-url"} ]
     }
 }
+```
